@@ -2,6 +2,7 @@
 
 **A Modular Multi-Tile HBM3-Protocol 1T1C Embedded DRAM Architecture in SkyWater 130 nm CMOS**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25546164.svg)](https://doi.org/10.5281/zenodo.25546164)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![PDK: SkyWater SKY130](https://img.shields.io/badge/PDK-SkyWater_SKY130_130nm-008c6e.svg)](https://github.com/google/skywater-pdk)
 [![RTL Regression: 4/4 PASS](https://img.shields.io/badge/Multi--Tile_RTL-2x%20%7C%204x%20%7C%208x%20%7C%2020x%20PASS-brightgreen.svg)](#2-multi-tile-rtl--floorplan-verification-2--4--8--20)
@@ -185,8 +186,11 @@ Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff)
   author       = {Taş, İlker},
   title        = {{OpenHBM3-Tiled: A Modular Multi-Tile HBM3-Protocol 1T1C DRAM Architecture in SkyWater 130 nm CMOS}},
   year         = {2026},
-  publisher    = {ITLabsAI Open Source Hardware Initiative},
-  howpublished = {\url{https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled}},
-  note         = {ORCID: 0009-0008-5265-3720}
+  month        = dec,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25546164},
+  url          = {https://doi.org/10.5281/zenodo.25546164},
+  note         = {GitHub: https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled · ORCID: 0009-0008-5265-3720}
 }
 ```

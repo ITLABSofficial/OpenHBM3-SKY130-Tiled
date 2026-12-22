@@ -2,7 +2,7 @@
 
 **İlker Taş** — ORCID [0009-0008-5265-3720](https://orcid.org/0009-0008-5265-3720) · ITLabsAI Open Source Hardware Initiative
 
-*Revision `v8b-tapeout` (SkyWater SKY130, Apache-2.0) · Repository: [github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled](https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled) · Every reported metric is tied directly to tracked CSV datasets (`docs/paper/data/`) and open-source EDA flows (`Yosys`, `OpenROAD`, `KLayout`, `OSS CVC`, `Icarus Verilog`).*
+*Revision `v8b-tapeout` (SkyWater SKY130, Apache-2.0) · December 22, 2026 · DOI: [10.5281/zenodo.25546164](https://doi.org/10.5281/zenodo.25546164) · Repository: [github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled](https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled) · Every reported metric is tied directly to tracked CSV datasets (`docs/paper/data/`) and open-source EDA flows (`Yosys`, `OpenROAD`, `KLayout`, `OSS CVC`, `Icarus Verilog`).*
 
 > **Abstract** — Open-source embedded DRAM demonstrations in the SkyWater 130 nm CMOS (SKY130) process have thus far been restricted to fixed single-macro test chips, leaving multi-macro capacity scaling, inter-tile clock distribution, high-voltage supply routing, and multi-tile physical sign-off largely unexplored in open EDA toolchains. This paper introduces **OpenHBM3-Tiled**, a parameterizable multi-tile HBM3-protocol 1T1C embedded DRAM architecture (`NTILES × 16 KB net / 18 KB raw`) that scales cleanly across `2×` (`32 KB` net), `4×` (`64 KB`), `8×` (`128 KB`), and `20×` (`320 KB`) capacities—and geometrically up to `96×` (`1.50 MB` net) inside a full `32 × 26 mm` SKY130 stepper reticle—while preserving an identical **136-pad ESD ring** (zero additional external pads) and fixed `RL = 18 / WL = 6` protocol latency. Three hardware co-design mechanisms resolve the physical bottlenecks of multi-macro tiling: (1) a **Face-to-Face Mirror-Spine** floorplan (`Tile 0 = MX`, `440 µm` central digital spine, `Tile 1 = R0`) that cuts total placement wirelength (HPWL) by **41.3%** (`6.49 m → 3.81 m`); (2) a **Self-Phase-Locking Parallel-Root Clock Architecture (`T18`)** that eliminates `19.79 ns` serial clock-tree stacking (`−57.4%` `dclk` delay) and guarantees PVT-invariant `CK → WCK` alignment across `2×..20×` using only two symmetric `clkinv_4` inverters; and (3) **Single-Tile `REFab` Refresh Serialization (`T6`)** that bounds peak refresh current to `1×` regardless of tile count. All four verified capacities (`2×, 4×, 8×, 20×`) pass a 5-suite RTL regression (`0` errors, `0` floorplan overlaps). A complete `2× Tile (32 KB net / 36 KB raw)` chip (`4.48 × 5.76 mm = 25.80 mm²`, `752,723` instances including fillers, `400 Mb/s/pin` DDR over 80 data/DBI/ECC lanes) completes full RTL-to-GDSII sign-off: **Transistor-Level Block LVS `MATCH`** (`752,723` cells, `60,424` nets, `0` shorts/opens), **Top-Level 136/136-Pad Chip LVS `MATCH`**, **`0` detailed-route DRC**, **`0` antenna nets**, **`0` 5 nm off-grid shapes**, **`0` zero-area shapes**, **`12/12` positive `CK → WCK` edges** (`+0.361..+3.275 ns`), **`32/32` dual-tile bank timing and `1,160/1,160` macro control-pin slew PASS**, **`0` wire electromigration violations** across `1,214,371` segments, and **3-corner (`SS/TT/FF`) post-route SDF `cvc64` gate-level simulation** (`3,200/3,200` pin bits exact match, `0/0/0` real internal `$setuphold` violations). Finally, an empirical taxonomy of **28 multi-tile integration defects (`T1–T26`)** documents critical open-EDA blind spots caught only by independent cross-tool verification, while all remaining OCV residuals and foundry MPW precheck gates are itemized transparently.
 
@@ -207,10 +207,10 @@ Across nine physical iterations (`v1–v9`), we cataloged **28 distinct multi-ti
 
 **Quick-Start Reproducibility (`Apache-2.0`):**
 ```bash
-bash scripts/run_tiled_verify.sh                      # 4-capacity (2x/4x/8x/20x) 5-suite RTL regression
-python3 scripts/die/floorplan_tiled.py --ntiles 20    # Zero-overlap floorplan planner (any NTILES)
-python3 scripts/paper/figures_tiled.py plot           # Regenerate all 7 publication figures from tracked CSVs
-python3 scripts/die/silicon_redteam_audit.py          # Independent OpenDB/GDS pin, grid & jumper audit
+bash scripts/run_tiled_verify.sh                   # 4-capacity (2x/4x/8x/20x) RTL suite
+python3 scripts/die/floorplan_tiled.py --ntiles 20 # Zero-overlap floorplan planner
+python3 scripts/paper/figures_tiled.py plot        # Rebuild all 7 figures from CSVs
+python3 scripts/die/silicon_redteam_audit.py       # Independent OpenDB/GDS red-team audit
 ```
 
 ---

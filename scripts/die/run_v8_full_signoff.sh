@@ -9,10 +9,9 @@
 #   6) Full Transistor-Level Block LVS (sky130_lvs.sh -> Netlists match!)
 #   7) 3-corner Post-Route SDF cvc64 2-Tile Protocol GLS (SS/TT/FF)
 set -euo pipefail
-REPO=/home/it/OpenHBM3_sky130_tiled
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "$REPO"
-export PY=/home/it/eda_tools/orvenv/bin/python
-export PATH="/home/it/eda_tools/bin:$PATH"
+export PY="${PY:-$(which python3)}"
 export EXTRA_LEF="netlists/sky130/dram_macro/dram_macro_16x16x576.lef netlists/sky130/phy_analog/sst_out.lef netlists/sky130/phy_analog/ct_rx.lef"
 export EXTRA_GDS="netlists/sky130/dram_macro/dram_macro_16x16x576.gds.gz netlists/sky130/phy_analog/sst_out.gds.gz netlists/sky130/phy_analog/ct_rx.gds.gz"
 

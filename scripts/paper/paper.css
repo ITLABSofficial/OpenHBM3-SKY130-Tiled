@@ -109,16 +109,18 @@ pre code { background: none; padding: 0; }
 table {
   border-collapse: collapse;
   width: 100%;
-  font-size: 7.8pt;
-  line-height: 1.26;
-  margin: 6pt 0 3pt;
+  font-size: 7.7pt;
+  line-height: 1.24;
+  margin: 5pt 0 2.5pt;
   page-break-inside: avoid;
   break-inside: avoid;
+  page-break-after: avoid;
+  break-after: avoid;
 }
 
 th, td {
   border: 0.6pt solid #bfc6ce;
-  padding: 2.4pt 4.2pt;
+  padding: 2.0pt 3.8pt;
   vertical-align: top;
   text-align: left;
 }
@@ -163,9 +165,11 @@ p:has(> img) + p {
 
 table + p {
   font-family: "DejaVu Sans", sans-serif;
-  font-size: 8.0pt;
+  font-size: 7.9pt;
   color: #333333;
-  margin: 2pt 0 8pt;
+  margin: 2pt 0 7pt;
+  page-break-before: avoid;
+  break-before: avoid;
 }
 
 hr {

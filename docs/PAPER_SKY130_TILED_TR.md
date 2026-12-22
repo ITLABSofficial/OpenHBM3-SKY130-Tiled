@@ -2,7 +2,7 @@
 
 **İlker Taş** — ORCID [0009-0008-5265-3720](https://orcid.org/0009-0008-5265-3720) · ITLabsAI Açık Kaynak Donanım Girişimi
 
-*Sürüm `v8b-tapeout` (SkyWater SKY130, Apache-2.0) · Depo: [github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled](https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled) · Raporlanan her metrik takip edilen CSV veri setlerine (`docs/paper/data/`) ve tamamen açık kaynak EDA araç zincirine (`Yosys`, `OpenROAD`, `KLayout`, `OSS CVC`, `Icarus Verilog`) dayanmaktadır.*
+*Sürüm `v8b-tapeout` (SkyWater SKY130, Apache-2.0) · 22 Aralık 2026 · DOI: [10.5281/zenodo.25546164](https://doi.org/10.5281/zenodo.25546164) · Depo: [github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled](https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled) · Raporlanan her metrik takip edilen CSV veri setlerine (`docs/paper/data/`) ve tamamen açık kaynak EDA araç zincirine (`Yosys`, `OpenROAD`, `KLayout`, `OSS CVC`, `Icarus Verilog`) dayanmaktadır.*
 
 > **Özet** — SkyWater 130 nm CMOS (SKY130) sürecindeki açık kaynak gömülü DRAM gösterimleri bugüne dek sabit tek-makrolu test çipleriyle sınırlı kalmış; çoklu-makro kapasite ölçeklemesi, tile-arası saat dağıtımı, yüksek-gerilim güç yönlendirmesi ve çoklu-tile fiziksel sign-off sorunları açık EDA akışlarında sistematik olarak ele alınmamıştır. Bu makale, **sabit 136 pad'li ESD halkasını** (sıfır ek dış pad) ve sabit `RL = 18 / WL = 6` protokol gecikmesini koruyarak `2×` (`32 KB` net), `4×` (`64 KB`), `8×` (`128 KB`) ve `20×` (`320 KB`) kapasitelerine—ve tam bir `32 × 26 mm` SKY130 stepper retikülü içinde geometrik olarak `96×` (`1,50 MB` net) düzeyine—ölçeklenebilen parametrik HBM3-protokollü 1T1C gömülü DRAM mimarisi **OpenHBM3-Tiled (`NTILES × 16 KB net / 18 KB ham`)** tasarımını sunmaktadır. Çoklu-makro döşemenin doğurduğu fiziksel darboğazlar üç ortak-tasarım mekanizmasıyla çözülmüştür: (1) yerleştirme yarı-çevre tel uzunluğunu (HPWL) **%41,3** (`6,49 m → 3,81 m`) azaltan **Yüz-Yüze Aynalı-Omurga (Face-to-Face Mirror-Spine)** kat planı (`Tile 0 = MX`, `440 µm` merkez dijital omurga, `Tile 1 = R0`); (2) `19,79 ns`'lik seri saat-ağacı istiflenmesini ortadan kaldıran (`dclk` gecikmesi `−%57,4`) ve yalnızca iki simetrik `clkinv_4` tersleyicisiyle `2×..20×` boyunca PVT-bağımsız `CK → WCK` faz hizalaması sağlayan **Kendi-Fazını-Kilitleyen Paralel-Kök Saat Mimarisi (`T18`)**; ve (3) tile sayısından bağımsız olarak tepe tazeleme akımını `1×` düzeyinde tutan **Tek-Tile `REFab` Tazeleme Serileştirmesi (`T6`)**. Doğrulanan dört kapasitenin tamamı (`2×, 4×, 8×, 20×`) 5-paketlenmiş RTL regresyonundan (`0` hata, `0` kat planı çakışması) geçmiştir. Tam bir `2× Tile (32 KB net / 36 KB ham)` çipi (`4,48 × 5,76 mm = 25,80 mm²`, filler dâhil `752.723` hücre, 80 veri/DBI/ECC hattında `400 Mb/s/pin` DDR) uçtan uca RTL-to-GDSII sign-off sürecinden geçirilmiştir: **Transistör-Seviyesi Blok LVS `MATCH`** (`752.723` hücre, `60.424` ağ, `0` kısa/açık devre), **Üst-Seviye 136/136-Pad Çip LVS `MATCH`**, **`0` detailed-route DRC**, **`0` anten ağı**, **`0` 5 nm off-grid şekil**, **`0` sıfır-alan geometrisi**, **`12/12` pozitif `CK → WCK` kenarı** (`+0,361..+3,275 ns`), **32/32 çift-tile banka zamanlama ve `1.160/1.160` makro kontrol pini slew PASS**, `1.214.371` segmentte **`0` elektromigrasyon tel ihlali** ve **3-köşeli (`SS/TT/FF`) yönlendirme sonrası SDF `cvc64` kapı-seviyesi simülasyonu** (`3.200/3.200` pin biti birebir eşleşme, `0/0/0` gerçek dahili `$setuphold` ihlali). Son olarak, **28 çoklu-tile entegrasyon hatasının (`T1–T26`)** ampirik taksonomisi yalnızca bağımsız çapraz denetimle yakalanabilen açık-EDA kör noktalarını belgelemekte; kalan OCV artıkları ve dökümhane MPW precheck kapıları şeffaf biçimde sunulmaktadır.
 
@@ -207,10 +207,10 @@ Dokuz fiziksel yineleme (`v1–v9`) boyunca `docs/HATALAR.md` içinde **28 benze
 
 **Hızlı Başlangıç ve Yeniden Üretilebilirlik (`Apache-2.0`):**
 ```bash
-bash scripts/run_tiled_verify.sh                      # 4-kapasiteli (2x/4x/8x/20x) 5-suite RTL regresyonu
-python3 scripts/die/floorplan_tiled.py --ntiles 20    # Sıfır-çakışmalı kat planı hesaplayıcı (her NTILES)
-python3 scripts/paper/figures_tiled.py plot           # İzlenen CSV'lerden 7 makale grafiğini yeniden üret
-python3 scripts/die/silicon_redteam_audit.py          # Bağımsız OpenDB/GDS pin, ızgara ve köprü denetimi
+bash scripts/run_tiled_verify.sh                   # 4-kapasiteli (2x/4x/8x/20x) RTL testi
+python3 scripts/die/floorplan_tiled.py --ntiles 20 # Sıfır-çakışmalı kat planı hesaplayıcı
+python3 scripts/paper/figures_tiled.py plot        # İzlenen CSV'lerden 7 grafiği üret
+python3 scripts/die/silicon_redteam_audit.py       # Bağımsız OpenDB/GDS red-team denetimi
 ```
 
 ---
