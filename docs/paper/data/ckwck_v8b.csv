@@ -1,0 +1,13 @@
+corner,edge,check,slack_ns
+ss,rise,setup,0.8077
+ss,rise,hold,2.8665
+ss,fall,setup,0.3614
+ss,fall,hold,3.2748
+tt,rise,setup,1.332
+tt,rise,hold,2.4854
+tt,fall,setup,1.0917
+tt,fall,hold,2.6796
+ff,rise,setup,1.557
+ff,rise,hold,2.3223
+ff,fall,setup,1.3753
+ff,fall,hold,2.4652

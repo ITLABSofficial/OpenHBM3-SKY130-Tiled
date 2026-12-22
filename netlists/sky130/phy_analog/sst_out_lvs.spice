@@ -1,0 +1,419 @@
+* LVSTL DQ driver output stage: LVS reference written by sst_layout.py
+.subckt sst_out UP DN GU0 GU1 GU2 GU3 GU4 GD0 GD1 GD2 GD3 GD4 PAD VDDQ VSS
+MXMU_s0 nu0_s0 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s0 lu0_s0 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s0 lu1_s0 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s0 lu2_s0 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s0 lu3_s0 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s0 lu4_s0 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s0 nu0_s0 RMU_j1_s0 154.783 res_high_po_0p69
+RRMU_1_s0 RMU_j1_s0 PAD 154.783 res_high_po_0p69
+RRTU0_0_s0 lu0_s0 RTU0_j1_s0 868.781 res_high_po_0p69
+RRTU0_1_s0 RTU0_j1_s0 RTU0_j2_s0 868.781 res_high_po_0p69
+RRTU0_2_s0 RTU0_j2_s0 RTU0_j3_s0 868.781 res_high_po_0p69
+RRTU0_3_s0 RTU0_j3_s0 RTU0_j4_s0 868.781 res_high_po_0p69
+RRTU0_4_s0 RTU0_j4_s0 RTU0_j5_s0 868.781 res_high_po_0p69
+RRTU0_5_s0 RTU0_j5_s0 RTU0_j6_s0 868.781 res_high_po_0p69
+RRTU0_6_s0 RTU0_j6_s0 RTU0_j7_s0 868.781 res_high_po_0p69
+RRTU0_7_s0 RTU0_j7_s0 PAD 868.781 res_high_po_0p69
+RRTU1_0_s0 lu1_s0 RTU1_j1_s0 868.781 res_high_po_0p69
+RRTU1_1_s0 RTU1_j1_s0 RTU1_j2_s0 868.781 res_high_po_0p69
+RRTU1_2_s0 RTU1_j2_s0 RTU1_j3_s0 868.781 res_high_po_0p69
+RRTU1_3_s0 RTU1_j3_s0 PAD 868.781 res_high_po_0p69
+RRTU2_0_s0 lu2_s0 RTU2_j1_s0 868.781 res_high_po_0p69
+RRTU2_1_s0 RTU2_j1_s0 PAD 868.781 res_high_po_0p69
+RRTU3_0_s0 lu3_s0 RTU3_j1_s0 277.043 res_high_po_0p69
+RRTU3_1_s0 RTU3_j1_s0 PAD 277.043 res_high_po_0p69
+RRTU4_0_s0 lu4_s0 RTU4_j1_s0 352.013 res_high_po_0p69
+RRTU4_1_s0 RTU4_j1_s0 PAD 352.013 res_high_po_0p69
+MXMD_s0 nd0_s0 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s0 ld0_s0 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s0 ld1_s0 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s0 ld2_s0 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s0 ld3_s0 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s0 ld4_s0 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s0 nd0_s0 RMD_j1_s0 177.507 res_high_po_0p69
+RRMD_1_s0 RMD_j1_s0 PAD 177.507 res_high_po_0p69
+RRTD0_0_s0 ld0_s0 RTD0_j1_s0 1036.13 res_high_po_0p69
+RRTD0_1_s0 RTD0_j1_s0 RTD0_j2_s0 1036.13 res_high_po_0p69
+RRTD0_2_s0 RTD0_j2_s0 RTD0_j3_s0 1036.13 res_high_po_0p69
+RRTD0_3_s0 RTD0_j3_s0 RTD0_j4_s0 1036.13 res_high_po_0p69
+RRTD0_4_s0 RTD0_j4_s0 RTD0_j5_s0 1036.13 res_high_po_0p69
+RRTD0_5_s0 RTD0_j5_s0 RTD0_j6_s0 1036.13 res_high_po_0p69
+RRTD0_6_s0 RTD0_j6_s0 RTD0_j7_s0 1036.13 res_high_po_0p69
+RRTD0_7_s0 RTD0_j7_s0 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s0 ld1_s0 RTD1_j1_s0 1036.13 res_high_po_0p69
+RRTD1_1_s0 RTD1_j1_s0 RTD1_j2_s0 1036.13 res_high_po_0p69
+RRTD1_2_s0 RTD1_j2_s0 RTD1_j3_s0 1036.13 res_high_po_0p69
+RRTD1_3_s0 RTD1_j3_s0 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s0 ld2_s0 RTD2_j1_s0 1036.13 res_high_po_0p69
+RRTD2_1_s0 RTD2_j1_s0 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s0 ld3_s0 RTD3_j1_s0 416.436 res_high_po_0p69
+RRTD3_1_s0 RTD3_j1_s0 PAD 416.436 res_high_po_0p69
+RRTD4_0_s0 ld4_s0 RTD4_j1_s0 385.456 res_high_po_0p69
+RRTD4_1_s0 RTD4_j1_s0 PAD 385.456 res_high_po_0p69
+MXMU_s1 nu0_s1 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s1 lu0_s1 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s1 lu1_s1 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s1 lu2_s1 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s1 lu3_s1 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s1 lu4_s1 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s1 nu0_s1 RMU_j1_s1 154.783 res_high_po_0p69
+RRMU_1_s1 RMU_j1_s1 PAD 154.783 res_high_po_0p69
+RRTU0_0_s1 lu0_s1 RTU0_j1_s1 868.781 res_high_po_0p69
+RRTU0_1_s1 RTU0_j1_s1 RTU0_j2_s1 868.781 res_high_po_0p69
+RRTU0_2_s1 RTU0_j2_s1 RTU0_j3_s1 868.781 res_high_po_0p69
+RRTU0_3_s1 RTU0_j3_s1 RTU0_j4_s1 868.781 res_high_po_0p69
+RRTU0_4_s1 RTU0_j4_s1 RTU0_j5_s1 868.781 res_high_po_0p69
+RRTU0_5_s1 RTU0_j5_s1 RTU0_j6_s1 868.781 res_high_po_0p69
+RRTU0_6_s1 RTU0_j6_s1 RTU0_j7_s1 868.781 res_high_po_0p69
+RRTU0_7_s1 RTU0_j7_s1 PAD 868.781 res_high_po_0p69
+RRTU1_0_s1 lu1_s1 RTU1_j1_s1 868.781 res_high_po_0p69
+RRTU1_1_s1 RTU1_j1_s1 RTU1_j2_s1 868.781 res_high_po_0p69
+RRTU1_2_s1 RTU1_j2_s1 RTU1_j3_s1 868.781 res_high_po_0p69
+RRTU1_3_s1 RTU1_j3_s1 PAD 868.781 res_high_po_0p69
+RRTU2_0_s1 lu2_s1 RTU2_j1_s1 868.781 res_high_po_0p69
+RRTU2_1_s1 RTU2_j1_s1 PAD 868.781 res_high_po_0p69
+RRTU3_0_s1 lu3_s1 RTU3_j1_s1 277.043 res_high_po_0p69
+RRTU3_1_s1 RTU3_j1_s1 PAD 277.043 res_high_po_0p69
+RRTU4_0_s1 lu4_s1 RTU4_j1_s1 352.013 res_high_po_0p69
+RRTU4_1_s1 RTU4_j1_s1 PAD 352.013 res_high_po_0p69
+MXMD_s1 nd0_s1 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s1 ld0_s1 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s1 ld1_s1 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s1 ld2_s1 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s1 ld3_s1 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s1 ld4_s1 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s1 nd0_s1 RMD_j1_s1 177.507 res_high_po_0p69
+RRMD_1_s1 RMD_j1_s1 PAD 177.507 res_high_po_0p69
+RRTD0_0_s1 ld0_s1 RTD0_j1_s1 1036.13 res_high_po_0p69
+RRTD0_1_s1 RTD0_j1_s1 RTD0_j2_s1 1036.13 res_high_po_0p69
+RRTD0_2_s1 RTD0_j2_s1 RTD0_j3_s1 1036.13 res_high_po_0p69
+RRTD0_3_s1 RTD0_j3_s1 RTD0_j4_s1 1036.13 res_high_po_0p69
+RRTD0_4_s1 RTD0_j4_s1 RTD0_j5_s1 1036.13 res_high_po_0p69
+RRTD0_5_s1 RTD0_j5_s1 RTD0_j6_s1 1036.13 res_high_po_0p69
+RRTD0_6_s1 RTD0_j6_s1 RTD0_j7_s1 1036.13 res_high_po_0p69
+RRTD0_7_s1 RTD0_j7_s1 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s1 ld1_s1 RTD1_j1_s1 1036.13 res_high_po_0p69
+RRTD1_1_s1 RTD1_j1_s1 RTD1_j2_s1 1036.13 res_high_po_0p69
+RRTD1_2_s1 RTD1_j2_s1 RTD1_j3_s1 1036.13 res_high_po_0p69
+RRTD1_3_s1 RTD1_j3_s1 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s1 ld2_s1 RTD2_j1_s1 1036.13 res_high_po_0p69
+RRTD2_1_s1 RTD2_j1_s1 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s1 ld3_s1 RTD3_j1_s1 416.436 res_high_po_0p69
+RRTD3_1_s1 RTD3_j1_s1 PAD 416.436 res_high_po_0p69
+RRTD4_0_s1 ld4_s1 RTD4_j1_s1 385.456 res_high_po_0p69
+RRTD4_1_s1 RTD4_j1_s1 PAD 385.456 res_high_po_0p69
+MXMU_s2 nu0_s2 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s2 lu0_s2 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s2 lu1_s2 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s2 lu2_s2 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s2 lu3_s2 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s2 lu4_s2 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s2 nu0_s2 RMU_j1_s2 154.783 res_high_po_0p69
+RRMU_1_s2 RMU_j1_s2 PAD 154.783 res_high_po_0p69
+RRTU0_0_s2 lu0_s2 RTU0_j1_s2 868.781 res_high_po_0p69
+RRTU0_1_s2 RTU0_j1_s2 RTU0_j2_s2 868.781 res_high_po_0p69
+RRTU0_2_s2 RTU0_j2_s2 RTU0_j3_s2 868.781 res_high_po_0p69
+RRTU0_3_s2 RTU0_j3_s2 RTU0_j4_s2 868.781 res_high_po_0p69
+RRTU0_4_s2 RTU0_j4_s2 RTU0_j5_s2 868.781 res_high_po_0p69
+RRTU0_5_s2 RTU0_j5_s2 RTU0_j6_s2 868.781 res_high_po_0p69
+RRTU0_6_s2 RTU0_j6_s2 RTU0_j7_s2 868.781 res_high_po_0p69
+RRTU0_7_s2 RTU0_j7_s2 PAD 868.781 res_high_po_0p69
+RRTU1_0_s2 lu1_s2 RTU1_j1_s2 868.781 res_high_po_0p69
+RRTU1_1_s2 RTU1_j1_s2 RTU1_j2_s2 868.781 res_high_po_0p69
+RRTU1_2_s2 RTU1_j2_s2 RTU1_j3_s2 868.781 res_high_po_0p69
+RRTU1_3_s2 RTU1_j3_s2 PAD 868.781 res_high_po_0p69
+RRTU2_0_s2 lu2_s2 RTU2_j1_s2 868.781 res_high_po_0p69
+RRTU2_1_s2 RTU2_j1_s2 PAD 868.781 res_high_po_0p69
+RRTU3_0_s2 lu3_s2 RTU3_j1_s2 277.043 res_high_po_0p69
+RRTU3_1_s2 RTU3_j1_s2 PAD 277.043 res_high_po_0p69
+RRTU4_0_s2 lu4_s2 RTU4_j1_s2 352.013 res_high_po_0p69
+RRTU4_1_s2 RTU4_j1_s2 PAD 352.013 res_high_po_0p69
+MXMD_s2 nd0_s2 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s2 ld0_s2 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s2 ld1_s2 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s2 ld2_s2 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s2 ld3_s2 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s2 ld4_s2 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s2 nd0_s2 RMD_j1_s2 177.507 res_high_po_0p69
+RRMD_1_s2 RMD_j1_s2 PAD 177.507 res_high_po_0p69
+RRTD0_0_s2 ld0_s2 RTD0_j1_s2 1036.13 res_high_po_0p69
+RRTD0_1_s2 RTD0_j1_s2 RTD0_j2_s2 1036.13 res_high_po_0p69
+RRTD0_2_s2 RTD0_j2_s2 RTD0_j3_s2 1036.13 res_high_po_0p69
+RRTD0_3_s2 RTD0_j3_s2 RTD0_j4_s2 1036.13 res_high_po_0p69
+RRTD0_4_s2 RTD0_j4_s2 RTD0_j5_s2 1036.13 res_high_po_0p69
+RRTD0_5_s2 RTD0_j5_s2 RTD0_j6_s2 1036.13 res_high_po_0p69
+RRTD0_6_s2 RTD0_j6_s2 RTD0_j7_s2 1036.13 res_high_po_0p69
+RRTD0_7_s2 RTD0_j7_s2 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s2 ld1_s2 RTD1_j1_s2 1036.13 res_high_po_0p69
+RRTD1_1_s2 RTD1_j1_s2 RTD1_j2_s2 1036.13 res_high_po_0p69
+RRTD1_2_s2 RTD1_j2_s2 RTD1_j3_s2 1036.13 res_high_po_0p69
+RRTD1_3_s2 RTD1_j3_s2 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s2 ld2_s2 RTD2_j1_s2 1036.13 res_high_po_0p69
+RRTD2_1_s2 RTD2_j1_s2 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s2 ld3_s2 RTD3_j1_s2 416.436 res_high_po_0p69
+RRTD3_1_s2 RTD3_j1_s2 PAD 416.436 res_high_po_0p69
+RRTD4_0_s2 ld4_s2 RTD4_j1_s2 385.456 res_high_po_0p69
+RRTD4_1_s2 RTD4_j1_s2 PAD 385.456 res_high_po_0p69
+MXMU_s3 nu0_s3 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s3 lu0_s3 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s3 lu1_s3 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s3 lu2_s3 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s3 lu3_s3 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s3 lu4_s3 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s3 nu0_s3 RMU_j1_s3 154.783 res_high_po_0p69
+RRMU_1_s3 RMU_j1_s3 PAD 154.783 res_high_po_0p69
+RRTU0_0_s3 lu0_s3 RTU0_j1_s3 868.781 res_high_po_0p69
+RRTU0_1_s3 RTU0_j1_s3 RTU0_j2_s3 868.781 res_high_po_0p69
+RRTU0_2_s3 RTU0_j2_s3 RTU0_j3_s3 868.781 res_high_po_0p69
+RRTU0_3_s3 RTU0_j3_s3 RTU0_j4_s3 868.781 res_high_po_0p69
+RRTU0_4_s3 RTU0_j4_s3 RTU0_j5_s3 868.781 res_high_po_0p69
+RRTU0_5_s3 RTU0_j5_s3 RTU0_j6_s3 868.781 res_high_po_0p69
+RRTU0_6_s3 RTU0_j6_s3 RTU0_j7_s3 868.781 res_high_po_0p69
+RRTU0_7_s3 RTU0_j7_s3 PAD 868.781 res_high_po_0p69
+RRTU1_0_s3 lu1_s3 RTU1_j1_s3 868.781 res_high_po_0p69
+RRTU1_1_s3 RTU1_j1_s3 RTU1_j2_s3 868.781 res_high_po_0p69
+RRTU1_2_s3 RTU1_j2_s3 RTU1_j3_s3 868.781 res_high_po_0p69
+RRTU1_3_s3 RTU1_j3_s3 PAD 868.781 res_high_po_0p69
+RRTU2_0_s3 lu2_s3 RTU2_j1_s3 868.781 res_high_po_0p69
+RRTU2_1_s3 RTU2_j1_s3 PAD 868.781 res_high_po_0p69
+RRTU3_0_s3 lu3_s3 RTU3_j1_s3 277.043 res_high_po_0p69
+RRTU3_1_s3 RTU3_j1_s3 PAD 277.043 res_high_po_0p69
+RRTU4_0_s3 lu4_s3 RTU4_j1_s3 352.013 res_high_po_0p69
+RRTU4_1_s3 RTU4_j1_s3 PAD 352.013 res_high_po_0p69
+MXMD_s3 nd0_s3 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s3 ld0_s3 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s3 ld1_s3 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s3 ld2_s3 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s3 ld3_s3 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s3 ld4_s3 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s3 nd0_s3 RMD_j1_s3 177.507 res_high_po_0p69
+RRMD_1_s3 RMD_j1_s3 PAD 177.507 res_high_po_0p69
+RRTD0_0_s3 ld0_s3 RTD0_j1_s3 1036.13 res_high_po_0p69
+RRTD0_1_s3 RTD0_j1_s3 RTD0_j2_s3 1036.13 res_high_po_0p69
+RRTD0_2_s3 RTD0_j2_s3 RTD0_j3_s3 1036.13 res_high_po_0p69
+RRTD0_3_s3 RTD0_j3_s3 RTD0_j4_s3 1036.13 res_high_po_0p69
+RRTD0_4_s3 RTD0_j4_s3 RTD0_j5_s3 1036.13 res_high_po_0p69
+RRTD0_5_s3 RTD0_j5_s3 RTD0_j6_s3 1036.13 res_high_po_0p69
+RRTD0_6_s3 RTD0_j6_s3 RTD0_j7_s3 1036.13 res_high_po_0p69
+RRTD0_7_s3 RTD0_j7_s3 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s3 ld1_s3 RTD1_j1_s3 1036.13 res_high_po_0p69
+RRTD1_1_s3 RTD1_j1_s3 RTD1_j2_s3 1036.13 res_high_po_0p69
+RRTD1_2_s3 RTD1_j2_s3 RTD1_j3_s3 1036.13 res_high_po_0p69
+RRTD1_3_s3 RTD1_j3_s3 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s3 ld2_s3 RTD2_j1_s3 1036.13 res_high_po_0p69
+RRTD2_1_s3 RTD2_j1_s3 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s3 ld3_s3 RTD3_j1_s3 416.436 res_high_po_0p69
+RRTD3_1_s3 RTD3_j1_s3 PAD 416.436 res_high_po_0p69
+RRTD4_0_s3 ld4_s3 RTD4_j1_s3 385.456 res_high_po_0p69
+RRTD4_1_s3 RTD4_j1_s3 PAD 385.456 res_high_po_0p69
+MXMU_s4 nu0_s4 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s4 lu0_s4 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s4 lu1_s4 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s4 lu2_s4 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s4 lu3_s4 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s4 lu4_s4 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s4 nu0_s4 RMU_j1_s4 154.783 res_high_po_0p69
+RRMU_1_s4 RMU_j1_s4 PAD 154.783 res_high_po_0p69
+RRTU0_0_s4 lu0_s4 RTU0_j1_s4 868.781 res_high_po_0p69
+RRTU0_1_s4 RTU0_j1_s4 RTU0_j2_s4 868.781 res_high_po_0p69
+RRTU0_2_s4 RTU0_j2_s4 RTU0_j3_s4 868.781 res_high_po_0p69
+RRTU0_3_s4 RTU0_j3_s4 RTU0_j4_s4 868.781 res_high_po_0p69
+RRTU0_4_s4 RTU0_j4_s4 RTU0_j5_s4 868.781 res_high_po_0p69
+RRTU0_5_s4 RTU0_j5_s4 RTU0_j6_s4 868.781 res_high_po_0p69
+RRTU0_6_s4 RTU0_j6_s4 RTU0_j7_s4 868.781 res_high_po_0p69
+RRTU0_7_s4 RTU0_j7_s4 PAD 868.781 res_high_po_0p69
+RRTU1_0_s4 lu1_s4 RTU1_j1_s4 868.781 res_high_po_0p69
+RRTU1_1_s4 RTU1_j1_s4 RTU1_j2_s4 868.781 res_high_po_0p69
+RRTU1_2_s4 RTU1_j2_s4 RTU1_j3_s4 868.781 res_high_po_0p69
+RRTU1_3_s4 RTU1_j3_s4 PAD 868.781 res_high_po_0p69
+RRTU2_0_s4 lu2_s4 RTU2_j1_s4 868.781 res_high_po_0p69
+RRTU2_1_s4 RTU2_j1_s4 PAD 868.781 res_high_po_0p69
+RRTU3_0_s4 lu3_s4 RTU3_j1_s4 277.043 res_high_po_0p69
+RRTU3_1_s4 RTU3_j1_s4 PAD 277.043 res_high_po_0p69
+RRTU4_0_s4 lu4_s4 RTU4_j1_s4 352.013 res_high_po_0p69
+RRTU4_1_s4 RTU4_j1_s4 PAD 352.013 res_high_po_0p69
+MXMD_s4 nd0_s4 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s4 ld0_s4 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s4 ld1_s4 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s4 ld2_s4 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s4 ld3_s4 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s4 ld4_s4 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s4 nd0_s4 RMD_j1_s4 177.507 res_high_po_0p69
+RRMD_1_s4 RMD_j1_s4 PAD 177.507 res_high_po_0p69
+RRTD0_0_s4 ld0_s4 RTD0_j1_s4 1036.13 res_high_po_0p69
+RRTD0_1_s4 RTD0_j1_s4 RTD0_j2_s4 1036.13 res_high_po_0p69
+RRTD0_2_s4 RTD0_j2_s4 RTD0_j3_s4 1036.13 res_high_po_0p69
+RRTD0_3_s4 RTD0_j3_s4 RTD0_j4_s4 1036.13 res_high_po_0p69
+RRTD0_4_s4 RTD0_j4_s4 RTD0_j5_s4 1036.13 res_high_po_0p69
+RRTD0_5_s4 RTD0_j5_s4 RTD0_j6_s4 1036.13 res_high_po_0p69
+RRTD0_6_s4 RTD0_j6_s4 RTD0_j7_s4 1036.13 res_high_po_0p69
+RRTD0_7_s4 RTD0_j7_s4 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s4 ld1_s4 RTD1_j1_s4 1036.13 res_high_po_0p69
+RRTD1_1_s4 RTD1_j1_s4 RTD1_j2_s4 1036.13 res_high_po_0p69
+RRTD1_2_s4 RTD1_j2_s4 RTD1_j3_s4 1036.13 res_high_po_0p69
+RRTD1_3_s4 RTD1_j3_s4 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s4 ld2_s4 RTD2_j1_s4 1036.13 res_high_po_0p69
+RRTD2_1_s4 RTD2_j1_s4 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s4 ld3_s4 RTD3_j1_s4 416.436 res_high_po_0p69
+RRTD3_1_s4 RTD3_j1_s4 PAD 416.436 res_high_po_0p69
+RRTD4_0_s4 ld4_s4 RTD4_j1_s4 385.456 res_high_po_0p69
+RRTD4_1_s4 RTD4_j1_s4 PAD 385.456 res_high_po_0p69
+MXMU_s5 nu0_s5 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s5 lu0_s5 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s5 lu1_s5 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s5 lu2_s5 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s5 lu3_s5 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s5 lu4_s5 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s5 nu0_s5 RMU_j1_s5 154.783 res_high_po_0p69
+RRMU_1_s5 RMU_j1_s5 PAD 154.783 res_high_po_0p69
+RRTU0_0_s5 lu0_s5 RTU0_j1_s5 868.781 res_high_po_0p69
+RRTU0_1_s5 RTU0_j1_s5 RTU0_j2_s5 868.781 res_high_po_0p69
+RRTU0_2_s5 RTU0_j2_s5 RTU0_j3_s5 868.781 res_high_po_0p69
+RRTU0_3_s5 RTU0_j3_s5 RTU0_j4_s5 868.781 res_high_po_0p69
+RRTU0_4_s5 RTU0_j4_s5 RTU0_j5_s5 868.781 res_high_po_0p69
+RRTU0_5_s5 RTU0_j5_s5 RTU0_j6_s5 868.781 res_high_po_0p69
+RRTU0_6_s5 RTU0_j6_s5 RTU0_j7_s5 868.781 res_high_po_0p69
+RRTU0_7_s5 RTU0_j7_s5 PAD 868.781 res_high_po_0p69
+RRTU1_0_s5 lu1_s5 RTU1_j1_s5 868.781 res_high_po_0p69
+RRTU1_1_s5 RTU1_j1_s5 RTU1_j2_s5 868.781 res_high_po_0p69
+RRTU1_2_s5 RTU1_j2_s5 RTU1_j3_s5 868.781 res_high_po_0p69
+RRTU1_3_s5 RTU1_j3_s5 PAD 868.781 res_high_po_0p69
+RRTU2_0_s5 lu2_s5 RTU2_j1_s5 868.781 res_high_po_0p69
+RRTU2_1_s5 RTU2_j1_s5 PAD 868.781 res_high_po_0p69
+RRTU3_0_s5 lu3_s5 RTU3_j1_s5 277.043 res_high_po_0p69
+RRTU3_1_s5 RTU3_j1_s5 PAD 277.043 res_high_po_0p69
+RRTU4_0_s5 lu4_s5 RTU4_j1_s5 352.013 res_high_po_0p69
+RRTU4_1_s5 RTU4_j1_s5 PAD 352.013 res_high_po_0p69
+MXMD_s5 nd0_s5 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s5 ld0_s5 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s5 ld1_s5 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s5 ld2_s5 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s5 ld3_s5 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s5 ld4_s5 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s5 nd0_s5 RMD_j1_s5 177.507 res_high_po_0p69
+RRMD_1_s5 RMD_j1_s5 PAD 177.507 res_high_po_0p69
+RRTD0_0_s5 ld0_s5 RTD0_j1_s5 1036.13 res_high_po_0p69
+RRTD0_1_s5 RTD0_j1_s5 RTD0_j2_s5 1036.13 res_high_po_0p69
+RRTD0_2_s5 RTD0_j2_s5 RTD0_j3_s5 1036.13 res_high_po_0p69
+RRTD0_3_s5 RTD0_j3_s5 RTD0_j4_s5 1036.13 res_high_po_0p69
+RRTD0_4_s5 RTD0_j4_s5 RTD0_j5_s5 1036.13 res_high_po_0p69
+RRTD0_5_s5 RTD0_j5_s5 RTD0_j6_s5 1036.13 res_high_po_0p69
+RRTD0_6_s5 RTD0_j6_s5 RTD0_j7_s5 1036.13 res_high_po_0p69
+RRTD0_7_s5 RTD0_j7_s5 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s5 ld1_s5 RTD1_j1_s5 1036.13 res_high_po_0p69
+RRTD1_1_s5 RTD1_j1_s5 RTD1_j2_s5 1036.13 res_high_po_0p69
+RRTD1_2_s5 RTD1_j2_s5 RTD1_j3_s5 1036.13 res_high_po_0p69
+RRTD1_3_s5 RTD1_j3_s5 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s5 ld2_s5 RTD2_j1_s5 1036.13 res_high_po_0p69
+RRTD2_1_s5 RTD2_j1_s5 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s5 ld3_s5 RTD3_j1_s5 416.436 res_high_po_0p69
+RRTD3_1_s5 RTD3_j1_s5 PAD 416.436 res_high_po_0p69
+RRTD4_0_s5 ld4_s5 RTD4_j1_s5 385.456 res_high_po_0p69
+RRTD4_1_s5 RTD4_j1_s5 PAD 385.456 res_high_po_0p69
+MXMU_s6 nu0_s6 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s6 lu0_s6 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s6 lu1_s6 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s6 lu2_s6 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s6 lu3_s6 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s6 lu4_s6 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s6 nu0_s6 RMU_j1_s6 154.783 res_high_po_0p69
+RRMU_1_s6 RMU_j1_s6 PAD 154.783 res_high_po_0p69
+RRTU0_0_s6 lu0_s6 RTU0_j1_s6 868.781 res_high_po_0p69
+RRTU0_1_s6 RTU0_j1_s6 RTU0_j2_s6 868.781 res_high_po_0p69
+RRTU0_2_s6 RTU0_j2_s6 RTU0_j3_s6 868.781 res_high_po_0p69
+RRTU0_3_s6 RTU0_j3_s6 RTU0_j4_s6 868.781 res_high_po_0p69
+RRTU0_4_s6 RTU0_j4_s6 RTU0_j5_s6 868.781 res_high_po_0p69
+RRTU0_5_s6 RTU0_j5_s6 RTU0_j6_s6 868.781 res_high_po_0p69
+RRTU0_6_s6 RTU0_j6_s6 RTU0_j7_s6 868.781 res_high_po_0p69
+RRTU0_7_s6 RTU0_j7_s6 PAD 868.781 res_high_po_0p69
+RRTU1_0_s6 lu1_s6 RTU1_j1_s6 868.781 res_high_po_0p69
+RRTU1_1_s6 RTU1_j1_s6 RTU1_j2_s6 868.781 res_high_po_0p69
+RRTU1_2_s6 RTU1_j2_s6 RTU1_j3_s6 868.781 res_high_po_0p69
+RRTU1_3_s6 RTU1_j3_s6 PAD 868.781 res_high_po_0p69
+RRTU2_0_s6 lu2_s6 RTU2_j1_s6 868.781 res_high_po_0p69
+RRTU2_1_s6 RTU2_j1_s6 PAD 868.781 res_high_po_0p69
+RRTU3_0_s6 lu3_s6 RTU3_j1_s6 277.043 res_high_po_0p69
+RRTU3_1_s6 RTU3_j1_s6 PAD 277.043 res_high_po_0p69
+RRTU4_0_s6 lu4_s6 RTU4_j1_s6 352.013 res_high_po_0p69
+RRTU4_1_s6 RTU4_j1_s6 PAD 352.013 res_high_po_0p69
+MXMD_s6 nd0_s6 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s6 ld0_s6 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s6 ld1_s6 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s6 ld2_s6 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s6 ld3_s6 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s6 ld4_s6 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s6 nd0_s6 RMD_j1_s6 177.507 res_high_po_0p69
+RRMD_1_s6 RMD_j1_s6 PAD 177.507 res_high_po_0p69
+RRTD0_0_s6 ld0_s6 RTD0_j1_s6 1036.13 res_high_po_0p69
+RRTD0_1_s6 RTD0_j1_s6 RTD0_j2_s6 1036.13 res_high_po_0p69
+RRTD0_2_s6 RTD0_j2_s6 RTD0_j3_s6 1036.13 res_high_po_0p69
+RRTD0_3_s6 RTD0_j3_s6 RTD0_j4_s6 1036.13 res_high_po_0p69
+RRTD0_4_s6 RTD0_j4_s6 RTD0_j5_s6 1036.13 res_high_po_0p69
+RRTD0_5_s6 RTD0_j5_s6 RTD0_j6_s6 1036.13 res_high_po_0p69
+RRTD0_6_s6 RTD0_j6_s6 RTD0_j7_s6 1036.13 res_high_po_0p69
+RRTD0_7_s6 RTD0_j7_s6 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s6 ld1_s6 RTD1_j1_s6 1036.13 res_high_po_0p69
+RRTD1_1_s6 RTD1_j1_s6 RTD1_j2_s6 1036.13 res_high_po_0p69
+RRTD1_2_s6 RTD1_j2_s6 RTD1_j3_s6 1036.13 res_high_po_0p69
+RRTD1_3_s6 RTD1_j3_s6 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s6 ld2_s6 RTD2_j1_s6 1036.13 res_high_po_0p69
+RRTD2_1_s6 RTD2_j1_s6 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s6 ld3_s6 RTD3_j1_s6 416.436 res_high_po_0p69
+RRTD3_1_s6 RTD3_j1_s6 PAD 416.436 res_high_po_0p69
+RRTD4_0_s6 ld4_s6 RTD4_j1_s6 385.456 res_high_po_0p69
+RRTD4_1_s6 RTD4_j1_s6 PAD 385.456 res_high_po_0p69
+MXMU_s7 nu0_s7 UP VDDQ VSS nfet_01v8 W=4U L=0.15U
+MXTU0_s7 lu0_s7 GU0 VDDQ VSS nfet_01v8 W=0.42U L=0.15U
+MXTU1_s7 lu1_s7 GU1 VDDQ VSS nfet_01v8 W=0.84U L=0.15U
+MXTU2_s7 lu2_s7 GU2 VDDQ VSS nfet_01v8 W=1.68U L=0.15U
+MXTU3_s7 lu3_s7 GU3 VDDQ VSS nfet_01v8 W=3.36U L=0.15U
+MXTU4_s7 lu4_s7 GU4 VDDQ VSS nfet_01v8 W=6.72U L=0.15U
+RRMU_0_s7 nu0_s7 RMU_j1_s7 154.783 res_high_po_0p69
+RRMU_1_s7 RMU_j1_s7 PAD 154.783 res_high_po_0p69
+RRTU0_0_s7 lu0_s7 RTU0_j1_s7 868.781 res_high_po_0p69
+RRTU0_1_s7 RTU0_j1_s7 RTU0_j2_s7 868.781 res_high_po_0p69
+RRTU0_2_s7 RTU0_j2_s7 RTU0_j3_s7 868.781 res_high_po_0p69
+RRTU0_3_s7 RTU0_j3_s7 RTU0_j4_s7 868.781 res_high_po_0p69
+RRTU0_4_s7 RTU0_j4_s7 RTU0_j5_s7 868.781 res_high_po_0p69
+RRTU0_5_s7 RTU0_j5_s7 RTU0_j6_s7 868.781 res_high_po_0p69
+RRTU0_6_s7 RTU0_j6_s7 RTU0_j7_s7 868.781 res_high_po_0p69
+RRTU0_7_s7 RTU0_j7_s7 PAD 868.781 res_high_po_0p69
+RRTU1_0_s7 lu1_s7 RTU1_j1_s7 868.781 res_high_po_0p69
+RRTU1_1_s7 RTU1_j1_s7 RTU1_j2_s7 868.781 res_high_po_0p69
+RRTU1_2_s7 RTU1_j2_s7 RTU1_j3_s7 868.781 res_high_po_0p69
+RRTU1_3_s7 RTU1_j3_s7 PAD 868.781 res_high_po_0p69
+RRTU2_0_s7 lu2_s7 RTU2_j1_s7 868.781 res_high_po_0p69
+RRTU2_1_s7 RTU2_j1_s7 PAD 868.781 res_high_po_0p69
+RRTU3_0_s7 lu3_s7 RTU3_j1_s7 277.043 res_high_po_0p69
+RRTU3_1_s7 RTU3_j1_s7 PAD 277.043 res_high_po_0p69
+RRTU4_0_s7 lu4_s7 RTU4_j1_s7 352.013 res_high_po_0p69
+RRTU4_1_s7 RTU4_j1_s7 PAD 352.013 res_high_po_0p69
+MXMD_s7 nd0_s7 DN VSS VSS nfet_01v8 W=2.7U L=0.15U
+MXTD0_s7 ld0_s7 GD0 VSS VSS nfet_01v8 W=0.42U L=0.15U
+MXTD1_s7 ld1_s7 GD1 VSS VSS nfet_01v8 W=0.84U L=0.15U
+MXTD2_s7 ld2_s7 GD2 VSS VSS nfet_01v8 W=1.68U L=0.15U
+MXTD3_s7 ld3_s7 GD3 VSS VSS nfet_01v8 W=3.36U L=0.15U
+MXTD4_s7 ld4_s7 GD4 VSS VSS nfet_01v8 W=6.72U L=0.15U
+RRMD_0_s7 nd0_s7 RMD_j1_s7 177.507 res_high_po_0p69
+RRMD_1_s7 RMD_j1_s7 PAD 177.507 res_high_po_0p69
+RRTD0_0_s7 ld0_s7 RTD0_j1_s7 1036.13 res_high_po_0p69
+RRTD0_1_s7 RTD0_j1_s7 RTD0_j2_s7 1036.13 res_high_po_0p69
+RRTD0_2_s7 RTD0_j2_s7 RTD0_j3_s7 1036.13 res_high_po_0p69
+RRTD0_3_s7 RTD0_j3_s7 RTD0_j4_s7 1036.13 res_high_po_0p69
+RRTD0_4_s7 RTD0_j4_s7 RTD0_j5_s7 1036.13 res_high_po_0p69
+RRTD0_5_s7 RTD0_j5_s7 RTD0_j6_s7 1036.13 res_high_po_0p69
+RRTD0_6_s7 RTD0_j6_s7 RTD0_j7_s7 1036.13 res_high_po_0p69
+RRTD0_7_s7 RTD0_j7_s7 PAD 1036.13 res_high_po_0p69
+RRTD1_0_s7 ld1_s7 RTD1_j1_s7 1036.13 res_high_po_0p69
+RRTD1_1_s7 RTD1_j1_s7 RTD1_j2_s7 1036.13 res_high_po_0p69
+RRTD1_2_s7 RTD1_j2_s7 RTD1_j3_s7 1036.13 res_high_po_0p69
+RRTD1_3_s7 RTD1_j3_s7 PAD 1036.13 res_high_po_0p69
+RRTD2_0_s7 ld2_s7 RTD2_j1_s7 1036.13 res_high_po_0p69
+RRTD2_1_s7 RTD2_j1_s7 PAD 1036.13 res_high_po_0p69
+RRTD3_0_s7 ld3_s7 RTD3_j1_s7 416.436 res_high_po_0p69
+RRTD3_1_s7 RTD3_j1_s7 PAD 416.436 res_high_po_0p69
+RRTD4_0_s7 ld4_s7 RTD4_j1_s7 385.456 res_high_po_0p69
+RRTD4_1_s7 RTD4_j1_s7 PAD 385.456 res_high_po_0p69
+.ends

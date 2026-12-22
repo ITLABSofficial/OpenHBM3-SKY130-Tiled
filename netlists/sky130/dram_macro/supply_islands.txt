@@ -1,0 +1,7 @@
+VSS   1 metal net 
+VDD   1 metal net 
+VPP   1 metal net 
+VNWL  1 metal net 
+VBLP  1 metal net 
+VPL   1 metal net 
+SUPPLY_ISLANDS: PASS (0 supplies split)

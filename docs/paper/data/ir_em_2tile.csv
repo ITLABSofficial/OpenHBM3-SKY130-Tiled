@@ -1,0 +1,4 @@
+net,nom_v,pads,worst_mV,avg_mV,worst_pct,avg_pct,wire_over,wire_worst_x,via_over,via_worst_x
+VDD,1.8,4,110.0,38.2,6.12,2.12,0,0.873,2,1.692
+VSS,1.8,8,65.4,17.0,3.64,0.94,0,0.481,0,0.961
+VDDQ,0.4,11,19.5,1.81,4.89,0.45,0,0.4,3,1.407

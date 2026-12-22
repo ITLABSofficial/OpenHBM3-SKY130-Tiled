@@ -1,0 +1,22 @@
+* DQ receiver (StrongARM + SR latch): LVS reference written by dq_rx_layout.py
+.subckt dq_rx INP INN CKB Q QB VDD VSS
+MXT tail CKB VDD VDD pfet_01v8 W=8U L=0.15U
+MXI1 x1 INP tail VDD pfet_01v8 W=8U L=0.3U
+MXI2 x2 INN tail VDD pfet_01v8 W=8U L=0.3U
+MXP1 on op x1 VDD pfet_01v8 W=2U L=0.15U
+MXP2 op on x2 VDD pfet_01v8 W=2U L=0.15U
+MXSAP1 XSAm on VDD VDD pfet_01v8 W=2U L=0.15U
+MXSAP2 Q QB XSAm VDD pfet_01v8 W=2U L=0.15U
+MXSBP1 XSBm op VDD VDD pfet_01v8 W=2U L=0.15U
+MXSBP2 QB Q XSBm VDD pfet_01v8 W=2U L=0.15U
+MXN1 on op VSS VSS nfet_01v8 W=1U L=0.15U
+MXN2 op on VSS VSS nfet_01v8 W=1U L=0.15U
+MXR1 x1 CKB VSS VSS nfet_01v8 W=0.5U L=0.15U
+MXR2 x2 CKB VSS VSS nfet_01v8 W=0.5U L=0.15U
+MXR3 on CKB VSS VSS nfet_01v8 W=0.5U L=0.15U
+MXR4 op CKB VSS VSS nfet_01v8 W=0.5U L=0.15U
+MXSAN1 Q on VSS VSS nfet_01v8 W=1U L=0.15U
+MXSAN2 Q QB VSS VSS nfet_01v8 W=1U L=0.15U
+MXSBN1 QB op VSS VSS nfet_01v8 W=1U L=0.15U
+MXSBN2 QB Q VSS VSS nfet_01v8 W=1U L=0.15U
+.ends

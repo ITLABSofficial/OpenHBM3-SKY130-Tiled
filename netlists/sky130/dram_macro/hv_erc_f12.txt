@@ -1,0 +1,4 @@
+subcircuits with devices: 5  device lines: 34
+word-line-domain nets per subcircuit: {'dram_wldrv': ['VNWL', 'VPP', 'WL', 'a', 'b', 'c', 'd']}
+devices with the word line on their gate: {'nfet_g5v0d10v5': 2}
+ERRORS: 0

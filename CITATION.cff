@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "OpenHBM3-Tiled: A Modular Multi-Tile HBM3-Protocol 1T1C DRAM Architecture in SkyWater 130 nm CMOS"
+message: "If you use this hardware architecture, sign-off flow, or dataset, please cite it as below."
+type: software
+authors:
+  - family-names: "Taş"
+    given-names: "İlker"
+    orcid: "https://orcid.org/0009-0008-5265-3720"
+    affiliation: "ITLabsAI Open Source Hardware Initiative"
+repository-code: "https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled"
+license: Apache-2.0
+version: "v1.0.0-v8b-tapeout"
+date-released: "2026-12-23"
+keywords:
+  - HBM3
+  - 1T1C DRAM
+  - SkyWater SKY130
+  - open-source EDA
+  - OpenROAD
+  - KLayout
+  - multi-tile memory
+  - Mirror-Spine
+  - parallel-root clocking
+  - physical sign-off

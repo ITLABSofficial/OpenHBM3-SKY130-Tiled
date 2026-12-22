@@ -1,0 +1,7 @@
+category,count,caught_by
+"RTL & Multi-Tile Protocol (T1-T4, T6, T9)",6,RTL Sim / Audit
+"Floorplan & Routing Congestion (T10, T12, T14)",3,Floorplan / GRT
+"Clock Tree & PVT Phase-Lock (T5, T13, T15, T17-T20b)",8,Post-CTS / OpenSTA
+"Multi-Tile PDN & Supply Bridges (T7, T11, T13b, T21)",4,PDN / Chip LVS
+"Sign-Off Flow, ECO & DRC/LVS Scripts (T8, T16, T23-T25)",5,KLayout DRC / ECO
+"Hidden Pin & Macro LEF/GDS Seams (T22, T26)",2,Red-Team / Block LVS

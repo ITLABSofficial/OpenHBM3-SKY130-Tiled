@@ -1,0 +1,7 @@
+Full macro dram_macro_16x16x576 (layout after the Magic fixes, 5 V markers in the cells):
+  Magic DRC, drc(full), Magic 8.3.703 + sky130A.tech (scripts/build_magic_sky130.sh): 0
+  KLayout sky130A_mr.drc 2024.2.11_01.09, feol + beol + offgrid: 0
+
+2026-11-20, bit-cell metal 4 as four stripes (scripts/dram_macro/dram_layout.py): KLayout sky130A_mr feol + beol + offgrid: 0; LVS (hierarchical, full macro): match; LEF unchanged. Magic DRC (drc(full), Magic 8.3.703): 0.
+2026-11-20, density dummies in the bit cell (fill datatypes 41/28, 56/28, 23/28): KLayout sky130A_mr 0, Magic drc(full) 0, LVS match, LEF unchanged.
+2026-11-21, metal-4 straps on the control rails (STRAPS=1, build/dram_macro/fullst; becomes the release macro with die16): KLayout sky130A_mr 0, Magic drc(full) 0, LVS hierarchical match, LEF unchanged.

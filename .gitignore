@@ -1,0 +1,15 @@
+# Build outputs, extracted parasitics, and heavy GDS/ODB artifacts
+build/
+synth/sky130/
+synth/sky130
+
+# Python & EDA temporary files
+__pycache__/
+*.py[cod]
+*.vvp
+*.vcd
+*.fst
+*.log
+*.tmp
+abc.history
+.DS_Store

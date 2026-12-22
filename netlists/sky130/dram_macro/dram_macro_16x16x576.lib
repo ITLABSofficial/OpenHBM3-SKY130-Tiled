@@ -1,0 +1,6946 @@
+library (dram_macro_16x16x576) {
+  delay_model : table_lookup ;
+  time_unit : "1ns" ;
+  voltage_unit : "1V" ;
+  current_unit : "1mA" ;
+  capacitive_load_unit (1, pf) ;
+  nom_voltage : 1.8 ; nom_temperature : 25 ; nom_process : 1 ;
+  input_threshold_pct_rise : 50 ; input_threshold_pct_fall : 50 ;
+  output_threshold_pct_rise : 50 ; output_threshold_pct_fall : 50 ;
+  slew_lower_threshold_pct_rise : 20 ; slew_upper_threshold_pct_rise : 80 ;
+  slew_lower_threshold_pct_fall : 20 ; slew_upper_threshold_pct_fall : 80 ;
+  default_max_transition : 1.5 ;
+  cell (dram_macro_16x16x576) {
+    dont_use : true ;
+    dont_touch : true ;
+    area : 0 ;
+    pin (DSEL) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (GEQ) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (GSAE) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (GSAEB) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (DL0) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB0) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL1) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB1) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL2) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB2) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL3) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB3) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL4) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB4) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL5) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB5) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL6) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB6) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL7) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB7) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL8) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB8) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL9) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB9) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL10) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB10) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL11) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB11) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL12) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB12) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL13) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB13) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL14) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB14) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL15) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB15) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL16) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB16) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL17) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB17) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL18) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB18) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL19) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB19) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL20) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB20) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL21) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB21) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL22) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB22) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL23) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB23) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL24) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB24) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL25) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB25) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL26) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB26) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL27) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB27) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL28) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB28) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL29) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB29) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL30) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB30) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL31) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB31) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL32) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB32) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL33) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB33) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL34) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB34) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL35) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB35) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL36) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB36) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL37) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB37) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL38) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB38) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL39) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB39) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL40) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB40) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL41) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB41) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL42) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB42) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL43) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB43) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL44) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB44) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL45) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB45) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL46) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB46) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL47) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB47) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL48) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB48) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL49) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB49) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL50) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB50) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL51) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB51) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL52) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB52) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL53) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB53) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL54) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB54) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL55) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB55) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL56) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB56) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL57) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB57) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL58) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB58) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL59) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB59) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL60) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB60) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL61) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB61) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL62) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB62) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL63) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB63) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL64) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB64) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL65) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB65) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL66) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB66) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL67) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB67) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL68) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB68) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL69) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB69) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL70) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB70) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL71) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB71) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL72) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB72) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL73) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB73) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL74) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB74) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL75) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB75) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL76) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB76) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL77) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB77) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL78) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB78) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL79) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB79) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL80) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB80) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL81) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB81) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL82) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB82) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL83) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB83) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL84) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB84) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL85) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB85) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL86) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB86) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL87) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB87) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL88) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB88) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL89) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB89) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL90) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB90) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL91) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB91) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL92) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB92) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL93) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB93) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL94) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB94) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL95) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB95) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL96) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB96) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL97) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB97) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL98) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB98) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL99) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB99) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL100) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB100) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL101) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB101) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL102) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB102) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL103) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB103) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL104) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB104) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL105) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB105) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL106) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB106) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL107) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB107) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL108) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB108) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL109) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB109) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL110) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB110) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL111) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB111) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL112) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB112) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL113) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB113) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL114) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB114) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL115) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB115) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL116) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB116) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL117) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB117) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL118) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB118) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL119) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB119) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL120) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB120) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL121) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB121) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL122) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB122) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL123) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB123) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL124) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB124) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL125) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB125) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL126) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB126) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL127) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB127) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL128) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB128) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL129) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB129) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL130) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB130) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL131) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB131) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL132) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB132) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL133) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB133) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL134) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB134) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL135) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB135) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL136) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB136) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL137) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB137) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL138) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB138) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL139) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB139) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL140) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB140) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL141) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB141) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL142) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB142) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL143) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB143) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL144) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB144) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL145) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB145) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL146) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB146) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL147) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB147) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL148) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB148) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL149) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB149) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL150) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB150) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL151) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB151) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL152) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB152) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL153) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB153) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL154) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB154) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL155) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB155) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL156) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB156) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL157) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB157) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL158) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB158) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL159) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB159) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL160) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB160) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL161) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB161) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL162) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB162) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL163) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB163) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL164) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB164) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL165) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB165) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL166) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB166) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL167) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB167) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL168) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB168) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL169) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB169) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL170) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB170) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL171) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB171) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL172) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB172) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL173) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB173) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL174) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB174) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL175) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB175) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL176) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB176) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL177) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB177) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL178) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB178) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL179) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB179) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL180) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB180) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL181) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB181) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL182) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB182) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL183) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB183) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL184) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB184) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL185) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB185) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL186) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB186) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL187) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB187) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL188) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB188) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL189) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB189) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL190) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB190) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL191) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB191) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL192) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB192) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL193) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB193) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL194) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB194) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL195) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB195) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL196) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB196) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL197) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB197) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL198) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB198) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL199) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB199) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL200) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB200) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL201) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB201) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL202) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB202) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL203) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB203) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL204) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB204) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL205) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB205) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL206) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB206) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL207) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB207) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL208) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB208) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL209) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB209) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL210) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB210) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL211) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB211) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL212) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB212) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL213) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB213) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL214) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB214) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL215) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB215) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL216) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB216) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL217) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB217) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL218) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB218) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL219) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB219) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL220) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB220) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL221) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB221) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL222) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB222) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL223) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB223) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL224) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB224) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL225) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB225) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL226) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB226) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL227) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB227) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL228) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB228) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL229) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB229) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL230) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB230) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL231) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB231) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL232) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB232) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL233) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB233) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL234) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB234) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL235) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB235) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL236) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB236) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL237) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB237) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL238) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB238) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL239) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB239) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL240) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB240) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL241) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB241) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL242) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB242) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL243) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB243) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL244) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB244) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL245) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB245) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL246) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB246) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL247) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB247) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL248) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB248) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL249) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB249) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL250) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB250) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL251) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB251) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL252) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB252) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL253) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB253) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL254) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB254) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL255) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB255) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL256) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB256) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL257) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB257) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL258) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB258) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL259) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB259) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL260) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB260) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL261) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB261) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL262) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB262) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL263) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB263) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL264) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB264) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL265) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB265) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL266) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB266) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL267) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB267) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL268) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB268) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL269) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB269) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL270) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB270) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL271) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB271) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL272) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB272) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL273) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB273) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL274) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB274) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL275) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB275) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL276) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB276) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL277) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB277) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL278) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB278) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL279) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB279) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL280) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB280) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL281) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB281) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL282) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB282) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL283) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB283) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL284) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB284) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL285) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB285) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL286) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB286) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL287) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB287) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL288) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB288) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL289) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB289) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL290) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB290) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL291) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB291) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL292) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB292) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL293) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB293) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL294) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB294) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL295) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB295) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL296) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB296) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL297) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB297) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL298) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB298) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL299) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB299) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL300) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB300) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL301) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB301) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL302) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB302) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL303) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB303) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL304) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB304) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL305) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB305) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL306) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB306) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL307) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB307) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL308) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB308) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL309) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB309) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL310) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB310) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL311) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB311) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL312) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB312) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL313) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB313) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL314) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB314) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL315) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB315) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL316) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB316) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL317) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB317) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL318) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB318) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL319) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB319) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL320) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB320) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL321) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB321) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL322) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB322) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL323) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB323) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL324) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB324) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL325) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB325) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL326) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB326) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL327) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB327) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL328) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB328) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL329) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB329) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL330) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB330) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL331) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB331) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL332) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB332) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL333) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB333) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL334) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB334) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL335) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB335) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL336) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB336) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL337) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB337) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL338) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB338) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL339) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB339) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL340) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB340) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL341) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB341) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL342) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB342) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL343) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB343) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL344) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB344) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL345) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB345) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL346) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB346) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL347) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB347) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL348) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB348) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL349) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB349) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL350) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB350) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL351) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB351) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL352) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB352) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL353) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB353) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL354) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB354) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL355) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB355) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL356) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB356) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL357) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB357) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL358) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB358) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL359) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB359) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL360) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB360) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL361) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB361) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL362) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB362) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL363) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB363) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL364) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB364) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL365) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB365) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL366) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB366) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL367) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB367) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL368) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB368) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL369) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB369) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL370) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB370) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL371) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB371) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL372) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB372) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL373) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB373) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL374) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB374) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL375) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB375) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL376) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB376) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL377) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB377) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL378) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB378) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL379) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB379) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL380) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB380) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL381) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB381) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL382) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB382) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL383) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB383) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL384) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB384) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL385) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB385) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL386) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB386) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL387) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB387) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL388) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB388) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL389) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB389) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL390) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB390) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL391) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB391) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL392) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB392) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL393) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB393) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL394) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB394) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL395) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB395) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL396) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB396) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL397) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB397) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL398) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB398) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL399) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB399) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL400) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB400) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL401) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB401) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL402) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB402) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL403) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB403) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL404) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB404) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL405) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB405) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL406) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB406) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL407) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB407) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL408) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB408) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL409) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB409) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL410) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB410) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL411) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB411) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL412) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB412) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL413) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB413) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL414) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB414) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL415) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB415) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL416) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB416) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL417) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB417) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL418) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB418) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL419) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB419) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL420) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB420) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL421) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB421) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL422) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB422) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL423) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB423) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL424) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB424) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL425) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB425) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL426) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB426) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL427) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB427) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL428) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB428) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL429) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB429) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL430) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB430) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL431) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB431) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL432) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB432) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL433) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB433) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL434) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB434) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL435) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB435) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL436) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB436) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL437) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB437) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL438) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB438) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL439) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB439) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL440) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB440) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL441) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB441) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL442) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB442) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL443) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB443) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL444) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB444) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL445) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB445) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL446) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB446) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL447) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB447) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL448) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB448) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL449) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB449) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL450) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB450) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL451) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB451) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL452) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB452) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL453) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB453) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL454) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB454) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL455) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB455) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL456) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB456) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL457) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB457) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL458) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB458) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL459) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB459) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL460) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB460) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL461) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB461) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL462) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB462) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL463) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB463) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL464) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB464) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL465) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB465) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL466) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB466) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL467) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB467) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL468) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB468) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL469) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB469) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL470) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB470) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL471) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB471) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL472) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB472) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL473) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB473) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL474) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB474) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL475) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB475) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL476) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB476) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL477) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB477) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL478) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB478) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL479) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB479) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL480) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB480) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL481) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB481) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL482) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB482) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL483) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB483) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL484) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB484) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL485) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB485) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL486) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB486) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL487) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB487) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL488) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB488) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL489) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB489) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL490) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB490) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL491) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB491) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL492) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB492) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL493) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB493) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL494) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB494) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL495) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB495) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL496) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB496) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL497) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB497) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL498) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB498) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL499) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB499) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL500) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB500) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL501) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB501) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL502) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB502) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL503) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB503) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL504) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB504) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL505) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB505) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL506) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB506) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL507) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB507) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL508) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB508) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL509) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB509) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL510) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB510) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL511) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB511) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL512) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB512) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL513) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB513) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL514) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB514) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL515) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB515) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL516) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB516) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL517) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB517) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL518) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB518) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL519) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB519) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL520) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB520) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL521) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB521) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL522) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB522) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL523) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB523) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL524) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB524) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL525) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB525) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL526) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB526) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL527) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB527) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL528) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB528) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL529) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB529) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL530) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB530) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL531) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB531) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL532) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB532) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL533) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB533) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL534) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB534) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL535) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB535) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL536) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB536) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL537) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB537) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL538) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB538) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL539) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB539) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL540) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB540) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL541) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB541) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL542) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB542) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL543) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB543) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL544) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB544) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL545) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB545) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL546) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB546) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL547) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB547) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL548) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB548) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL549) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB549) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL550) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB550) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL551) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB551) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL552) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB552) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL553) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB553) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL554) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB554) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL555) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB555) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL556) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB556) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL557) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB557) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL558) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB558) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL559) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB559) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL560) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB560) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL561) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB561) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL562) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB562) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL563) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB563) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL564) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB564) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL565) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB565) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL566) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB566) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL567) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB567) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL568) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB568) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL569) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB569) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL570) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB570) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL571) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB571) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL572) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB572) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL573) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB573) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL574) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB574) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DL575) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (DLB575) {
+      direction : inout ;
+      capacitance : 0.0200 ;
+    }
+    pin (IN0_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN0_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB0_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL0) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ0) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE0) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB0) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN1_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN1_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB1_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL1) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ1) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE1) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB1) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN2_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN2_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB2_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL2) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ2) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE2) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB2) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN3_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN3_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB3_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL3) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ3) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE3) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB3) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN4_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN4_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB4_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL4) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ4) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE4) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB4) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN5_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN5_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB5_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL5) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ5) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE5) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB5) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN6_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN6_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB6_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL6) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ6) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE6) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB6) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN7_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN7_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB7_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL7) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ7) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE7) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB7) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN8_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN8_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB8_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL8) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ8) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE8) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB8) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN9_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN9_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB9_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL9) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ9) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE9) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB9) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN10_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN10_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB10_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL10) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ10) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE10) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB10) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN11_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN11_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB11_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL11) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ11) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE11) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB11) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN12_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN12_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB12_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL12) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ12) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE12) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB12) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN13_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN13_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB13_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL13) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ13) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE13) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB13) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN14_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN14_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB14_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL14) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ14) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE14) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB14) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (IN15_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_0) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_1) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_2) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_3) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_4) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_5) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_6) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_7) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_8) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_9) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_10) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_11) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_12) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_13) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_14) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (IN15_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (INB15_15) {
+      direction : input ;
+      capacitance : 0.0082 ;
+    }
+    pin (CSL15) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (EQ15) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAE15) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+    pin (SAEB15) {
+      direction : input ;
+      capacitance : 0.0402 ;
+    }
+  }
+}

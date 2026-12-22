@@ -1,0 +1,141 @@
+library (sst_out_ss) {
+  delay_model : table_lookup ;
+  time_unit : "1ns" ;
+  voltage_unit : "1V" ;
+  current_unit : "1mA" ;
+  capacitive_load_unit (1, pf) ;
+  nom_voltage : 1.6 ; nom_temperature : 100 ; nom_process : 1 ;
+  input_threshold_pct_rise : 50 ; input_threshold_pct_fall : 50 ;
+  output_threshold_pct_rise : 50 ; output_threshold_pct_fall : 50 ;
+  slew_lower_threshold_pct_rise : 20 ; slew_upper_threshold_pct_rise : 80 ;
+  slew_lower_threshold_pct_fall : 20 ; slew_upper_threshold_pct_fall : 80 ;
+  default_max_transition : 1.5 ;
+  cell (sst_out) {
+    dont_use : true ;
+    dont_touch : true ;
+    area : 0 ;
+    pin (UP) {
+      direction : input ;
+      capacitance : 0.0428 ;
+    }
+    pin (DN) {
+      direction : input ;
+      capacitance : 0.0295 ;
+    }
+    pin (GU0) {
+      direction : input ;
+      capacitance : 0.0063 ;
+    }
+    pin (GU1) {
+      direction : input ;
+      capacitance : 0.0106 ;
+    }
+    pin (GU2) {
+      direction : input ;
+      capacitance : 0.0191 ;
+    }
+    pin (GU3) {
+      direction : input ;
+      capacitance : 0.0363 ;
+    }
+    pin (GU4) {
+      direction : input ;
+      capacitance : 0.0705 ;
+    }
+    pin (GD0) {
+      direction : input ;
+      capacitance : 0.0063 ;
+    }
+    pin (GD1) {
+      direction : input ;
+      capacitance : 0.0106 ;
+    }
+    pin (GD2) {
+      direction : input ;
+      capacitance : 0.0191 ;
+    }
+    pin (GD3) {
+      direction : input ;
+      capacitance : 0.0363 ;
+    }
+    pin (GD4) {
+      direction : input ;
+      capacitance : 0.0705 ;
+    }
+    pin (PAD) {
+      direction : output ;
+      timing () {
+        related_pin : "UP" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "DN" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GU0" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GU1" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GU2" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GU3" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GU4" ;
+        timing_sense : positive_unate ;
+        cell_rise (scalar) { values ("0.1300") ; }
+        rise_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GD0" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GD1" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GD2" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GD3" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+      timing () {
+        related_pin : "GD4" ;
+        timing_sense : positive_unate ;
+        cell_fall (scalar) { values ("0.2320") ; }
+        fall_transition (scalar) { values ("0.2") ; }
+      }
+    }
+  }
+}

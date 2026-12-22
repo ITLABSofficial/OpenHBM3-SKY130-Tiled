@@ -1,0 +1,18 @@
+* continuous-time LVSTL receiver: LVS reference written by ct_rx_layout.py
+.subckt ct_rx INP INN Q VDD VSS
+MXB nb nb VDD VDD pfet_01v8 W=2U L=0.5U
+MXT tail nb VDD VDD pfet_01v8 W=16U L=0.5U
+MXI1 d1 INP tail VDD pfet_01v8 W=16U L=0.3U
+MXI2 d2 INN tail VDD pfet_01v8 W=16U L=0.3U
+MXP7 m5 m5 VDD VDD pfet_01v8 W=7U L=0.15U
+MXP8 o m5 VDD VDD pfet_01v8 W=7U L=0.15U
+MXO1P ob o VDD VDD pfet_01v8 W=1U L=0.15U
+MXO2P Q ob VDD VDD pfet_01v8 W=2U L=0.15U
+MXBR nb VDD VSS VSS nfet_01v8 W=0.42U L=4U
+MXL1 d1 d1 VSS VSS nfet_01v8 W=2U L=0.5U
+MXL2 d2 d2 VSS VSS nfet_01v8 W=2U L=0.5U
+MXN5 m5 d2 VSS VSS nfet_01v8 W=4U L=0.5U
+MXN6 o d1 VSS VSS nfet_01v8 W=4U L=0.5U
+MXO1N ob o VSS VSS nfet_01v8 W=0.5U L=0.15U
+MXO2N Q ob VSS VSS nfet_01v8 W=1U L=0.15U
+.ends

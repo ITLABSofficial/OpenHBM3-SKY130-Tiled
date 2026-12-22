@@ -1,0 +1,21 @@
+LVS (scripts/dram_macro/dram.lvs; devices: nfet/pfet_01v8, nfet/pfet_g5v0d10v5 incl. deep-n-well p-well bodies, cap_mim_m3_1)
+  dram_array_4x4        : Netlists match
+  dram_bank_4x2         : Netlists match
+  dram_macro_2x4x2      : Netlists match flat and hierarchical (word-line drivers, strips, data path)
+  dram_macro_16x16x16   : Netlists match (13 744 devices: every bank, all 256 drivers), hierarchical in 2.3 s
+  dram_macro_16x16x576  : Netlists match, hierarchical, 60 s (KLayout 0.28.16, one core)
+                          405184 devices in the flat reference
+                          reference: dram_macro_16x16x576_hier.spice.gz, one subcircuit per layout cell;
+                          all 22 circuits Match:
+                            dram_bitcell_e / _o, dram_array_16x576, dram_sa_col, dram_gio_col,
+                            dram_bank0 .. dram_bank15, dram_macro_16x16x576
+                          (dram_wldrv is flattened into the macro on both sides: its VNWL devices
+                          sit in the deep n-well drawn by the macro, so they are extracted there)
+  run: scripts/dram_macro/lvs.sh <gds> <top>  (hierarchical when <gds>_hier.spice exists)
+  The published GDS has one cell per bit cell / array / strip (shared by the 16 banks); XOR
+  against the earlier GDS with per-bank copies: 0 differences on every drawn layer, so the
+  Magic and KLayout DRC results (drc_summary.txt) hold for it.
+Power pins (2026-11-18): met4 straps + via3 over the edge supply rails (VSS/VPP/VNWL left,
+  VDD/VBLP right 1.6 um wide for the die via4, VPL met4 1.6 um), full-length met4 LEF pins, met4 OBS opened over them.
+  KLayout DRC 0, hierarchical LVS: Netlists match (all circuits).
+2026-11-21, metal-4 straps on the control rails (STRAPS=1, build/dram_macro/fullst; becomes the release macro with die16): KLayout sky130A_mr 0, Magic drc(full) 0, LVS hierarchical match, LEF unchanged.

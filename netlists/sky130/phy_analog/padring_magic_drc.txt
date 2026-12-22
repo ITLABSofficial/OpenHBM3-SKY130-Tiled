@@ -1,0 +1,35 @@
+Magic DRC (drc(full), Magic 8.3.703, sky130A.tech) of the DRAM-die pad ring
+(build/padring/ring_dram.gds, scripts/padring/padring.py) and of every I/O cell it uses, read
+from the same merged GDS (scripts/padring/merge_io.py):
+
+  KLayout sky130A_mr.drc (FEOL + BEOL + grid), whole ring: 0
+  Magic, whole ring: 12 rule categories, every one of them also reported inside a foundry cell:
+
+    analog_esd_pad               8
+    com_bus_slice_10um           0
+    com_bus_slice_1um            13
+    com_bus_slice_20um           0
+    com_bus_slice_5um            0
+    corner_pad                   1
+    vccd_lvc_clamped_pad         6
+    vdda_hvc_clamped_pad         340
+    vddio_hvc_clamped_pad        340
+    vssa_hvc_clamped_pad         336
+    vssd_lvc_clamped_pad         6
+    vssio_hvc_clamped_pad        336
+
+  Ring categories and the cells that report them on their own:
+    diff/tap.3 LV-MV spacing, diff/tap.21, diff/tap.18/20  vddio / vssio / vdda / vssa hvc pads
+    diff/tap.8, nwell.4, LU.3                              vccd / vssd lvc pads
+    can't-overlap layers                                    all clamped pads
+    mcon.2                                                  analog_esd_pad
+    met2.3a                                                 vssio / vssa hvc pads
+    via4.2                                                  corner_pad
+    diff/tap.3 (LV) 146, diff/tap.10 138                    inside vccd_3 (vccd_lvc_clamped_pad), at
+                                                            pad-local (17..37, 17..18) um, the same
+                                                            spot as the pad's own diff/tap.8 errors
+                                                            (reproduced on a clip of that pad alone,
+                                                            flat and hierarchical); not at a cell edge
+  So no violation comes from the assembly (abutment, fillers, corners); the Magic findings are
+  in SkyWater's I/O cells as Magic reads them from GDS (the cells are signed off by the foundry
+  and are excluded from the Magic check of the user area in the Efabless flow).
