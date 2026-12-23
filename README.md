@@ -2,13 +2,14 @@
 
 **A Modular Multi-Tile HBM3-Protocol 1T1C Embedded DRAM Architecture in SkyWater 130 nm CMOS**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25546164.svg)](https://doi.org/10.5281/zenodo.25546164)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557778.svg)](https://doi.org/10.5281/zenodo.25557778)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![PDK: SkyWater SKY130](https://img.shields.io/badge/PDK-SkyWater_SKY130_130nm-008c6e.svg)](https://github.com/google/skywater-pdk)
 [![RTL Regression: 4/4 PASS](https://img.shields.io/badge/Multi--Tile_RTL-2x%20%7C%204x%20%7C%208x%20%7C%2020x%20PASS-brightgreen.svg)](#2-multi-tile-rtl--floorplan-verification-2--4--8--20)
 [![2x Physical Sign-Off: Block & Chip LVS MATCH](https://img.shields.io/badge/2x_GDSII_v8b-Block%20%26%20Chip%20LVS%20MATCH-1b5fa7.svg)](#key-verified-results-2-tile-v8b_tapeout)
 
 **Author:** İlker Taş — ORCID [0009-0008-5265-3720](https://orcid.org/0009-0008-5265-3720) · ITLabsAI Open Source Hardware Initiative  
+**Citation DOIs:** Version `v1.0.0`: [10.5281/zenodo.25557778](https://doi.org/10.5281/zenodo.25557778) · All versions (concept DOI): [10.5281/zenodo.25557777](https://doi.org/10.5281/zenodo.25557777)  
 **Papers:** [English PDF (`PAPER_SKY130_TILED.pdf`)](docs/paper/PAPER_SKY130_TILED.pdf) · [Markdown (EN)](docs/PAPER_SKY130_TILED.md) · [Türkçe PDF (`PAPER_SKY130_TILED_TR.pdf`)](docs/paper/PAPER_SKY130_TILED_TR.pdf) · [Markdown (TR)](docs/PAPER_SKY130_TILED_TR.md) · [28-Defect Empirical Log (`HATALAR.md`)](docs/HATALAR.md)
 
 ---
@@ -189,8 +190,8 @@ Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff)
   month        = dec,
   publisher    = {Zenodo},
   version      = {1.0.0},
-  doi          = {10.5281/zenodo.25546164},
-  url          = {https://doi.org/10.5281/zenodo.25546164},
-  note         = {GitHub: https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled · ORCID: 0009-0008-5265-3720}
+  doi          = {10.5281/zenodo.25557778},
+  url          = {https://doi.org/10.5281/zenodo.25557778},
+  note         = {Concept DOI (all versions): 10.5281/zenodo.25557777 · GitHub: https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled · ORCID: 0009-0008-5265-3720}
 }
 ```

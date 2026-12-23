@@ -8,11 +8,11 @@ authors:
     orcid: "https://orcid.org/0009-0008-5265-3720"
     affiliation: "ITLabsAI Open Source Hardware Initiative"
 repository-code: "https://github.com/ITLABSofficial/OpenHBM3-SKY130-Tiled"
-doi: "10.5281/zenodo.25546164"
-url: "https://doi.org/10.5281/zenodo.25546164"
+doi: "10.5281/zenodo.25557778"
+url: "https://doi.org/10.5281/zenodo.25557778"
 license: Apache-2.0
 version: "1.0.0"
-date-released: "2026-12-22"
+date-released: "2026-12-23"
 keywords:
   - HBM3
   - 1T1C DRAM

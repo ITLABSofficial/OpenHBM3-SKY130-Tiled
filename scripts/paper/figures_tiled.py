@@ -448,8 +448,8 @@ def plot():
     ax1b.spines['top'].set_visible(False)
     ax1b.spines['right'].set_color(ORANGE)
     ax1b.spines['right'].set_linewidth(0.9)
-    ax1b.plot(xs, dens, color=ORANGE, marker='o', lw=2.0, ms=5.5, label='Capacity Density (KB/mm²)')
-    ax1b.set_ylabel('Capacity Density (KB/mm²)', color=ORANGE, fontweight='bold')
+    ax1b.plot(xs, dens, color=ORANGE, marker='o', lw=2.0, ms=5.5, label='Raw Capacity Density (KB/mm²)')
+    ax1b.set_ylabel('Raw Capacity Density (KB/mm²)', color=ORANGE, fontweight='bold')
     ax1b.tick_params(axis='y', colors=ORANGE, labelsize=8.0)
     ax1b.set_ylim(0, 2.85)
     for x, dval in zip(xs, dens):
